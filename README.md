@@ -20,22 +20,22 @@ Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisicu
 ### Template
 
 ```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+# Passeio de barco em Cabo Frio ;)
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+Um passeio de barco em cabo fio Rio de Janeiro em um dia ensolarado com baleias orcas em volta do barco. Nesse barco há uma festa
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+Google Nano Banana
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+Criei um prompit descrevendo uma festa em um barco em Cabo Frio rodeado de baleias orcas 
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
+A imagem gerada foi um barco cercado por 4 baleias orcas.
 
 ## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
+O maior desafio e descrever a imagem sem ter algo para se basear, simplesmente só na descrição, por isso a descrição tem que ser o mais detalhada possível .
 ```
 
 ### Exemplos e Insigths
